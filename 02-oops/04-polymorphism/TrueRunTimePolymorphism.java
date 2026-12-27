@@ -113,6 +113,7 @@ public class TrueRunTimePolymorphism {
 
         //* Case 5: Unsafe Downcasting
 
+        @SuppressWarnings("unused")
         Employee emp4 = new Employee();
         //! COMPILER ALLOWS THIS BUT RUNTIME WILL THROW ClassCastException
         // SoftwareEngineer se3 = (SoftwareEngineer) emp4;  //emp4 is Employee Refrence and Object but SOftware object is not present in emp4 so it will not able to give SoftwareEng obejct to se3

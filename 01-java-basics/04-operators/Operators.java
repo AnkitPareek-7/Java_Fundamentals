@@ -31,6 +31,16 @@ public class Operators {
         System.out.println("a / (double)b (Decimal)   = " + (a / (double)b)); // 3.3333333333333335
         System.out.println("a % b (Remainder/Modulus) = " + (a % b)); // 2
 
+        // Division type casting example:
+        int num1 = 10;
+        int num2 = 4;
+        double c = num1/num2;
+                // this will calculate the decimal division of int values and then assign it to c, and converts it to the double, resulting in 2.0
+        System.out.println("\n Division Type Casting: " ); // 2.5
+        System.out.println("(double) num1 / num2 = " + (double) num1 / num2);
+        System.out.println("num1 / (double) num2 = " + num1 / (double) num2);
+        System.out.println("double c = num1 / num2 = " + c);
+        
 
         System.out.println("\n========== 2. UNARY OPERATORS (PRE vs POST INCREMENT) ==========");
         int x = 5;

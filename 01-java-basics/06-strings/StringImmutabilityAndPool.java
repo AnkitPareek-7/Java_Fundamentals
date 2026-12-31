@@ -33,9 +33,8 @@ public class StringImmutabilityAndPool {
 
 
         System.out.println("\n========== 2. STRING CONSTANT POOL (SCP) VS HEAP ==========");
-        // String Literals -> Stored in String Constant Pool (inside Heap) 
-        // # A literal is a fixed value that you directly write in your program's source code.
-
+        
+        // String Literals -> Stored in String Constant Pool (inside Heap)
         String str1 = "Java";
         String str2 = "Java"; // Points to the EXACT SAME object in SCP!
 

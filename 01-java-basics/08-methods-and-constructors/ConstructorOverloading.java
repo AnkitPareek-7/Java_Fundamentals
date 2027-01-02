@@ -42,3 +42,11 @@ public class ConstructorOverloading {
 
     }    
 }
+
+/*
+Output :
+Bike : Honda
+Bike : Suzuki, Model : Hayate
+Bike : Yamaha, Model : MT 10, Model Year : 2025
+Bike : Royal Enfield, Model : Hunter 350,  Model Year : 2025, Mileage : 35.2
+*/
